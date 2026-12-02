@@ -1,0 +1,13 @@
+{
+  "name": "rodic-rfi-workflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Assignment 4: RFI Workflow with Layer-wise Progress Monitoring",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev": "node scripts/run-dev.mjs",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "start": "node scripts/run-prod.mjs",
+    "test": "npm --prefix backend test"
+  }
+}

@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.at-risk-pattern {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(234, 88, 12, 0.35),
+    rgba(234, 88, 12, 0.35) 5px,
+    transparent 5px,
+    transparent 10px
+  );
+}
