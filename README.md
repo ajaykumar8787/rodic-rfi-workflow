@@ -1,4 +1,4 @@
-# Assignment 4: Road RFI Workflow & Layer-Wise Progress Monitoring
+# Road RFI Workflow & Layer-Wise Progress Monitoring
 
 A full-stack highway construction **Request for Inspection (RFI)** and **Layer-Wise Progress Monitoring** platform where **approved RFIs are the single source of truth for physical progress**.
 
