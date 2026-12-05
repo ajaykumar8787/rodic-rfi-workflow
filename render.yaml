@@ -3,7 +3,7 @@ services:
     name: rodic-rfi-workflow
     runtime: node
     plan: free
-    buildCommand: npm run install:all && npm run build
+    buildCommand: npm --prefix backend install --include=dev && npm --prefix frontend install --include=dev && npm run build
     startCommand: npm start
     envVars:
       - key: NODE_VERSION
