@@ -2,6 +2,9 @@
   "name": "rodic-rfi-workflow",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "description": "Assignment 4: RFI Workflow with Layer-wise Progress Monitoring",
   "scripts": {
     "install:all": "npm --prefix backend install && npm --prefix frontend install",

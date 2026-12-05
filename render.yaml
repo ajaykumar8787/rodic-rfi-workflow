@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: rodic-rfi-workflow
+    runtime: node
+    plan: free
+    buildCommand: npm run install:all && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22.20.0
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SQLITE_PATH
+        value: /tmp/rodic_rfi.db
