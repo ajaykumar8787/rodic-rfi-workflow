@@ -151,7 +151,7 @@ export function AdminPage({ pkg, onRefreshPackages }: AdminPageProps) {
               Variant Rules Configuration ({pkg.code})
             </h2>
             <p className="text-xs text-slate-500">
-              All 4 Assignment-4 variants (A, B, C, D) are implemented on the server and toggleable
+              All 4 variants (A, B, C, D) are implemented on the server and toggleable
               per package.
             </p>
           </div>

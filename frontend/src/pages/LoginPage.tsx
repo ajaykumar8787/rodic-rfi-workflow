@@ -29,7 +29,7 @@ export function LoginPage() {
         <div className="bg-slate-950 text-white p-8 flex flex-col justify-between space-y-6">
           <div className="space-y-4">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-semibold">
-              <ShieldCheck className="w-4 h-4" /> Assignment 4 • Rodic Full-Stack
+              <ShieldCheck className="w-4 h-4" /> Rodic Full-Stack
             </div>
             <h1 className="text-2xl font-bold leading-snug">
               Road RFI Workflow & Layer-Wise Progress Monitoring
